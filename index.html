@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz aniversário!! ^^</title>
+  <link rel="icon" type="image/png" href="https://i.pinimg.com/736x/e5/6b/86/e56b86ee05fbe229eb8b6abdb5b4da2d.jpg">
+  <!-- Fonte fofinha -->
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+  <style>
+    /* Fundo animado com cores pasteis */
+    @keyframes bgAnimation {
+        0% {background-color: #FFB6C1;}
+        25% {background-color: #FFDAB9;}
+        50% {background-color: #E0FFFF;}
+        75% {background-color: #FFFACD;}
+        100% {background-color: #FFB6C1;}
+    }
+
+    body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    animation: bgAnimation 15s infinite;
+    overflow: hidden;
+    
+    /* Impede seleção de texto */
+    user-select: none;
+    -webkit-user-select: none; /* Chrome, Safari */
+    -moz-user-select: none;    /* Firefox */
+    -ms-user-select: none;     /* IE/Edge */
+}
+
+    .container {
+        text-align: center;
+        background: rgba(255, 255, 255, 0.8);
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 0 30px rgba(0,0,0,0.2);
+        max-width: 600px;
+    }
+
+    h1 {
+        font-size: 3em;
+        margin-bottom: 0.5em;
+        color: #FF69B4;
+        text-shadow: 1px 1px #FFF;
+    }
+
+    p {
+        font-size: 1.5em;
+        margin-bottom: 1.5em;
+        color: #555;
+    }
+
+    button {
+        font-family: 'Patrick Hand', 'Comic Neue', cursive; /* Fonte fofinha */
+        font-size: 1.2em;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        background: #FFB6C1;
+        color: white;
+        cursor: pointer;
+        transition: transform 0.2s, background 0.2s;
+    }
+
+    button:hover {
+        transform: scale(1.1);
+        background: #FFA07A;
+    }
+
+    /* Confetes animados */
+    .confetti {
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        background-color: red;
+        top: -10px;
+        animation: fall 5s linear infinite;
+    }
+
+    @keyframes fall {
+        0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+        100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+    }
+
+    /* Modal */
+    .modal-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.5);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.4s ease;
+    }
+
+    .modal-overlay.show {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .modal {
+        background: #FFF0F5;
+        padding: 30px;
+        border-radius: 20px;
+        max-width: 500px;
+        text-align: center;
+        box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        transform: scale(0.8);
+        transition: transform 0.4s ease;
+    }
+
+    .modal-overlay.show .modal {
+        transform: scale(1);
+    }
+
+    .modal h2 {
+        margin-top: 0;
+        color: #FF69B4;
+    }
+
+    .modal p {
+        color: #555;
+        font-size: 1.2em;
+    }
+
+    .modal button {
+        font-family: 'Patrick Hand', 'Comic Neue', cursive;
+        margin-top: 20px;
+        background: #FFB6C1;
+    }
+
+    /* Vocaroo div fixo no canto inferior direito */
+    #vocarooContainer {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: rgba(255, 255, 255, 0.85);
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        display: none;
+        z-index: 1000;
+    }
+
+    #vocarooContainer iframe {
+        border-radius: 5px;
+    }
+  </style>
+</head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para willpoggers.</title>
+<style>
+    /* Fundo animado com cores pasteis */
+    @keyframes bgAnimation {
+        0% {background-color: #FFB6C1;}
+        25% {background-color: #FFDAB9;}
+        50% {background-color: #E0FFFF;}
+        75% {background-color: #FFFACD;}
+        100% {background-color: #FFB6C1;}
+    }
+
+    body {
+        margin: 0;
+        font-family: 'Comic Sans MS', cursive, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        animation: bgAnimation 15s infinite;
+        overflow: hidden;
+    }
+
+    .container {
+        text-align: center;
+        background: rgba(255, 255, 255, 0.8);
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 0 30px rgba(0,0,0,0.2);
+        max-width: 600px;
+    }
+
+    h1 {
+        font-size: 3em;
+        margin-bottom: 0.5em;
+        color: #FF69B4;
+        text-shadow: 1px 1px #FFF;
+    }
+
+    p {
+        font-size: 1.5em;
+        margin-bottom: 1.5em;
+        color: #555;
+    }
+
+    button {
+        font-size: 1.2em;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        background: #FFB6C1;
+        color: white;
+        cursor: pointer;
+        transition: transform 0.2s, background 0.2s;
+    }
+
+    button:hover {
+        transform: scale(1.1);
+        background: #FFA07A;
+    }
+
+    /* Confetes animados */
+    .confetti {
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        background-color: red;
+        top: -10px;
+        animation: fall 5s linear infinite;
+    }
+
+    @keyframes fall {
+        0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+        100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+    }
+
+    /* Modal */
+    .modal-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.5);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.4s ease;
+    }
+
+    .modal-overlay.show {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .modal {
+        background: #FFF0F5;
+        padding: 30px;
+        border-radius: 20px;
+        max-width: 500px;
+        text-align: center;
+        box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        transform: scale(0.8);
+        transition: transform 0.4s ease;
+    }
+
+    .modal-overlay.show .modal {
+        transform: scale(1);
+    }
+
+    .modal h2 {
+        margin-top: 0;
+        color: #FF69B4;
+    }
+
+    .modal p {
+        color: #555;
+        font-size: 1.2em;
+    }
+
+    .modal button {
+        margin-top: 20px;
+        background: #FFB6C1;
+    }
+
+    /* Vocaroo div fixo no canto inferior direito */
+    #vocarooContainer {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: rgba(255, 255, 255, 0.85);
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        display: none;
+        z-index: 1000;
+    }
+
+    #vocarooContainer iframe {
+        border-radius: 5px;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>Feliz aniversário, willpoggerss!! ^^</h1>
+    <p>Obrigado por ser o amigo que você é hoje. Esse site foi feito por Hazze, com carinho &lt;3</p>
+    <button onclick="showModal()">Clique aqui para uma surpresa 🎁</button>
+</div>
+
+<!-- iframe do Vocaroo fixo no canto -->
+<div id="vocarooContainer">
+    <iframe id="vocarooPlayer" width="300" height="60" src="https://vocaroo.com/embed/12J9pd2Zw0ut?autoplay=0" frameborder="0" allow="autoplay"></iframe>
+    <br>
+</div>
+
+<!-- Modal -->
+<div id="modalOverlay" class="modal-overlay">
+    <div class="modal">
+        <h2>🎉 Parabéns Will! 🎉</h2>
+        <p style="font-size:1.3em; color:#FF69B4; line-height:1.5em;">
+Feliz aniversário, irmão!!&lt;3<br>
+Hoje é o seu dia especial, cheio de risadas, abraços e momentos inesquecíveis!<br>
+Que todos os seus sonhos se realizem, que você continue sendo esse amigo incrível, divertido e único!<br>
+Obrigado por alegrar a vida de todos ao seu redor. Você é incrível, já te falaram isso?<br>
+Aproveite cada momento, sorria bastante e saiba que esse site foi feito com muito carinho só para você!<br>
+Agora, aproveite seu dia pra farmar muita aura, confio muito em ti, will. Você é capaz de tudo.&lt;3<br>
+E assim se completa mais um ano vivido. Você é realmente muito incrível, tá vivendo até hoje<br>
+E que nesse dia, você consiga ativar o Automatic Feed, e que o Luck te faça muita companhia, e o Paulo também.<br>
+Não se esqueça de ir no mercadinho comprar um docinho pra comemorar, você merece!&lt;3<br>
+Feliz aniversário, willpoggerss!!&lt;3<br>
+Com amor, Hazze.
+</p>
+        <button onclick="closeModal()">Fechar</button>
+    </div>
+</div>
+
+<script>
+    // Mostrar modal e tocar áudio
+    function showModal() {
+        document.getElementById('modalOverlay').classList.add('show');
+        const vocaroo = document.getElementById('vocarooContainer');
+        vocaroo.style.display = 'block';
+        const iframe = document.getElementById('vocarooPlayer');
+        iframe.src = iframe.src.replace('autoplay=0', 'autoplay=1');
+    }
+
+    // Fechar modal
+    function closeModal() {
+        document.getElementById('modalOverlay').classList.remove('show');
+    }
+
+    // Criar confetes animados
+    for (let i = 0; i < 100; i++) {
+        let confetti = document.createElement('div');
+        confetti.className = 'confetti';
+        confetti.style.left = Math.random() * window.innerWidth + 'px';
+        confetti.style.backgroundColor = `hsl(${Math.random()*360}, 70%, 85%)`;
+        confetti.style.animationDuration = (Math.random()*3 + 2) + 's';
+        confetti.style.width = confetti.style.height = (Math.random()*10 + 5) + 'px';
+        document.body.appendChild(confetti);
+    }
+</script>
+</body>
+</html>
